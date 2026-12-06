@@ -15,6 +15,17 @@ Choose a profile first, then add content that matches its Minecraft version and 
 
 Imported modpack profiles keep their own content and are not automatically given Coffee Client's usual added mods. The pack's setup stays separate from your other profiles.
 
+## Which window do I need?
+
+| Content                 | What it does                                          | Next step                                    |
+| :---------------------- | :---------------------------------------------------- | :------------------------------------------- |
+| Mods                    | Change or extend the game through its loader          | [Check compatibility](Mod-compatibility)     |
+| Shaders                 | Change lighting and rendering through a shader engine | [Install and enable shaders](Adding-shaders) |
+| Texture Packs           | Add Java resource packs such as textures or sounds    | [Enable a texture pack](Using-texture-packs) |
+| Complete modpack export | Provide a coordinated setup in a new profile          | [Import the modpack](Importing-modpacks)     |
+
+Stop Minecraft before changing its content. Keep the original download or a backup when experimenting with an existing world.
+
 ---
 
 [Wiki home](Home) · [Download Coffee Client](https://github.com/FlurryOG/CoffeeClient/releases/latest) · [Get help](Troubleshooting)

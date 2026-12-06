@@ -22,6 +22,19 @@ A cozy home for your Minecraft profiles, mods, and modpacks—and a little help 
 
 _Interface example with sample profiles._
 
+## Find the next step
+
+| You are thinking…                                  | Try this guide                                                                   |
+| :------------------------------------------------- | :------------------------------------------------------------------------------- |
+| Which loader should I choose?                      | [Choose a mod loader](Choosing-a-mod-loader)                                     |
+| Will this mod work in my profile?                  | [Check mod compatibility](Mod-compatibility)                                     |
+| I installed a shader, but nothing changed          | [Add and enable shaders](Adding-shaders)                                         |
+| How do I turn on my resource pack?                 | [Use texture packs](Using-texture-packs)                                         |
+| I want to protect my worlds before changing things | [Back up worlds and profiles](Backing-up-worlds)                                 |
+| My modpack has a newer release                     | [Update a modpack carefully](Updating-modpacks)                                  |
+| Launches are slow or frame rates are low           | [Performance and launch troubleshooting](Performance-and-launch-troubleshooting) |
+| My skin or cape is not working                     | [Skin and cape troubleshooting](Skin-and-cape-troubleshooting)                   |
+
 ## Make it yours
 
 - **Your profiles:** [Manage profiles](Managing-profiles), [duplicate a setup](Duplicating-profiles), or [open Minecraft for Windows](Minecraft-for-Windows).
@@ -32,6 +45,8 @@ _Interface example with sample profiles._
 ## Keep things running
 
 Read [Console and logs](Console-and-logs) when something goes wrong, [update Coffee Client](Updating-Coffee-Client) for launcher fixes, and check [Privacy and sharing](Privacy-and-sharing) before posting a report.
+
+For quick answers, open [Frequently asked questions](Frequently-asked-questions). If the guides do not solve it, [Reporting a problem](Reporting-a-problem) explains what to include so someone can help.
 
 The built-in **Guide & help** works offline. This GitHub wiki needs an internet connection. Instructions describe the current interface; older releases may look different.
 

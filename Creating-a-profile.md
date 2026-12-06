@@ -16,6 +16,8 @@ A profile keeps a Minecraft version, loader, and its game content together.
 
 ## After you create it
 
+If you are unsure which option fits your plans, read [Choose a mod loader](Choosing-a-mod-loader). The loader is chosen when the profile is created; use a separate profile for a different loader.
+
 The selected profile shows its name, version, loader, and player name on the Launcher screen. You can open **Mods**, **Shaders**, or **Texture Packs** for that profile. These are separate from another profile's content.
 
 For an existing Modrinth or CurseForge pack, use [Import a modpack](Importing-modpacks) instead of recreating it by hand. To copy a profile, see [Duplicate a profile](Duplicating-profiles).
