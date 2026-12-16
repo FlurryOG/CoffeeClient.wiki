@@ -12,6 +12,8 @@ Use **[the latest official release](https://github.com/FlurryOG/CoffeeClient/rel
 | Linux    | The x64 `.AppImage`            | Allow it to run as a program in your file manager, then open it. Keep it somewhere your user can write for automatic updates.       |
 | macOS    | The universal `.dmg` or `.zip` | Preview for Intel and Apple Silicon. It is unsigned and not notarized; macOS may block the first launch. Download updates manually. |
 
+These guides target the public **2.1.92** release. Java profiles are available on Windows, Linux and the macOS preview; **Bedrock gameplay is Windows-only**, not available on Linux/macOS. See [Platforms and release status](Platforms-and-release-status). Packaged downloads include the launcher runtime; players do not need Node.js or npm.
+
 On macOS, follow Apple's normal approval flow in **System Settings → Privacy & Security** if the downloaded app is blocked. Use only the official release; the preview does not support automatic launcher updates.
 
 ## Make your first profile
@@ -35,7 +37,7 @@ Want to use a complete pack instead? [Import a modpack](Importing-modpacks) rath
 - **Settings:** manage your account, appearance, updates, and advanced controls.
 - **Guide & help:** open the guide bundled with the launcher.
 
-Coffee Client can also open an installed, licensed copy of [Minecraft for Windows](Minecraft-for-Windows) on Windows. Java mods and Java account cosmetics do not manage Bedrock content.
+Coffee Client can also open [Minecraft for Windows](Minecraft-for-Windows) on Windows, with confirmed installation/version-change options on Windows x64 when the required account access and package are available. A valid game license is required. Java mods and Java account cosmetics do not manage Bedrock content.
 
 ## If something goes wrong
 

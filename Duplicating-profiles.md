@@ -16,6 +16,8 @@ The duplicate uses separate game and content directories. User data, including w
 
 When targeting another Minecraft version, Coffee Client reviews recognized mods and plans compatible replacements where available. Unknown files, unavailable downloads, and mods without a compatible release appear in the warning. Continuing can copy those mods disabled; review them before playing.
 
+The copy starts with no saved [server cards](Server-cards); those shortcuts are profile-owned. Supported [shared Java settings](Shared-game-settings) still apply when the copy launches.
+
 The loader stays the same. Create a new profile to use a different loader. A duplicate also does not replace a separate [backup](Backing-up-worlds), especially before opening an established world in another game version.
 
 ---

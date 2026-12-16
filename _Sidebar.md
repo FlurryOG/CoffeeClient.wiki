@@ -3,6 +3,7 @@
 **Start here**
 
 - [Getting started](Getting-started)
+- [Platforms and release status](Platforms-and-release-status)
 - [Frequently asked questions](Frequently-asked-questions)
 - [Create a profile](Creating-a-profile)
 - [Choose a loader](Choosing-a-mod-loader)
@@ -13,6 +14,8 @@
 **Profiles and content**
 
 - [Manage profiles](Managing-profiles)
+- [Server cards and Join](Server-cards)
+- [Shared Java settings](Shared-game-settings)
 - [Duplicate a profile](Duplicating-profiles)
 - [Import a modpack](Importing-modpacks)
 - [Mods, shaders, and packs](Mods-shaders-and-texture-packs)

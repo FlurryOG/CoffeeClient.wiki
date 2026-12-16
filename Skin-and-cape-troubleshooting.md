@@ -16,7 +16,7 @@ Make sure the correct Java account is signed in and selected, then choose the sk
 
 ## A cape is missing or did not change
 
-Select the correct account under **Settings → Account**, then open **Skins → Capes** and use **Refresh**. Only capes owned by that account can be equipped; Coffee Client cannot grant a new cape. A saved skin can also remember a cape choice: **Keep current cape** leaves it unchanged, while **No cape** removes it when the skin is applied. Skin and cape changes can finish separately, so read any partial-success message and check the cape before retrying. See [Capes](Capes).
+Select the correct account under **Settings → Account**, then open **Skins → Capes** and use **Refresh**. In 2.1.92 this gallery is **view-only**: clicking a cape changes its preview, not the account. Return to **Skins**, select a saved skin and choose an owned cape in its **Cape** selector, then **Apply skin**. Coffee Client cannot grant a new cape. **Keep current cape** leaves it unchanged, while **No cape** removes it when the skin is applied. Skin and cape changes can finish separately, so read any partial-success message and check the cape before retrying. See [Capes](Capes).
 
 If the issue continues, use [Reporting a problem](Reporting-a-problem) to share the relevant error without exposing account details or sign-in codes.
 
